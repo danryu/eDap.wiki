@@ -1,13 +1,5 @@
 Welcome to the eDap wiki!
 
-The following diff is the difference between:
-- playing aiffs with aurora (16bit at least)
-- not playing aiffs but playing wavs
-
-
-
-
-
     diff --git a/third-party/jplayer/js/jquery.jplayer.js b/third-party/jplayer/js/jquery.jplayer.js
     index 039b063de9c95d6a0a4503893ae9bef13c994e06..a8963d294cc22c928748d5b041417659724d8afd 100644
     --- a/third-party/jplayer/js/jquery.jplayer.js
